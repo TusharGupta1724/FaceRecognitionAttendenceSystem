@@ -1,0 +1,16 @@
+# Database
+attendance.db
+
+# Face Data
+face_data/
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+biometric_env/
+env/
